@@ -1,5 +1,5 @@
 import { ArrowUp } from 'lucide-react'
-import { CONTACT_EMAIL, NAV_LINKS, SOCIALS, YEAR } from '../site.js'
+import { CONTACT_EMAIL, LOGO_SRC, NAV_LINKS, SOCIALS, YEAR } from '../site.js'
 
 export default function Footer() {
   return (
@@ -7,8 +7,16 @@ export default function Footer() {
       <div className="container-edge py-14 md:py-20">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
-            <a href="#home" className="font-serif text-lg tracking-[0.28em] text-cream">
-              WEBATELIER
+            <a href="#home" className="inline-block">
+              <img
+                src={LOGO_SRC}
+                alt="WEBATELIER Logo"
+                width={709}
+                height={709}
+                loading="lazy"
+                decoding="async"
+                className="aspect-square size-16 rounded-full object-contain md:size-20"
+              />
             </a>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-stone">
               A web design and development studio crafting digital experiences for brands that refuse to blend in.

@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
 import ArrowSwap from './ArrowSwap.jsx'
 import Magnetic from './Magnetic.jsx'
-import { CONTACT_EMAIL, EASE, NAV_LINKS } from '../site.js'
+import { CONTACT_EMAIL, EASE, LOGO_SRC, NAV_LINKS } from '../site.js'
 import { useIntro } from '../intro.js'
 
 export default function Navbar() {
@@ -59,9 +59,16 @@ export default function Navbar() {
           <a
             href="#home"
             onClick={() => setOpen(false)}
-            className="font-serif text-[1.0625rem] tracking-[0.28em] text-cream"
+            className="block shrink-0"
           >
-            WEBATELIER
+            <img
+              src={LOGO_SRC}
+              alt="WEBATELIER Logo"
+              width={709}
+              height={709}
+              decoding="async"
+              className="aspect-square size-10 rounded-full object-contain md:size-11"
+            />
           </a>
 
           <ul className="hidden items-center gap-10 md:flex">

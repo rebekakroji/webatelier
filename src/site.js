@@ -11,6 +11,9 @@ export const NAV_LINKS = [
 
 export const CONTACT_EMAIL = 'wwebatelier@gmail.com'
 
+// WA monogram (served from /public)
+export const LOGO_SRC = '/images/webatelier-logo-cropped.png'
+
 export const INSTAGRAM = {
   label: 'Instagram',
   handle: '@webatelier.al',
