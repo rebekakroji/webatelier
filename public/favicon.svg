@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0A0A0A"/><text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-style="italic" fill="#EDE7DC">W</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <circle cx="256" cy="256" r="246" fill="#FDF6EE" stroke="#BAA890" stroke-width="20"/>
+  <g transform="translate(256 256) scale(0.83) translate(-354 -354)">
+    <g fill="#18130F">
+      <path d="M107 233 H186.5 V239 Q170 240 169.9 250 L247 442 L225.5 481.5 L222.5 480 L134.3 250 Q131 240 115 239 H107 Z"/>
+      <path d="M235 233 H326.5 V239 Q303 240 301 250 L364 430 L344.5 481.5 L342.5 480 L260.6 250 Q258 240 239 239 H235 Z"/>
+      <path d="M440 233.5 L443.5 233.5 L538 462 Q541 474 561 475 V482 H466 V475 Q487 474 491 462 L422.7 282 Z"/>
+    </g>
+    <g fill="none" stroke="#18130F" stroke-width="10">
+      <path d="M228 474 L298 335"/>
+      <path d="M442 236 L390 341"/>
+      <path d="M300 322 C345 312 440 350 486 430"/>
+    </g>
+    <circle cx="580.5" cy="449" r="16.5" fill="#957E5F"/>
+  </g>
+</svg>
